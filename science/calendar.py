@@ -13,6 +13,7 @@ import numpy as np
 from numpy.typing import ArrayLike, NDArray
 
 DAY_ZERO = date(2025, 1, 20)
+LONG_AHEAD = 400  # days: whatever comes every year has come by then
 
 # What moves the sales of a day, in the order that every array over events has. Ramadan has four parts, because the week
 # in which the cupboards are filled has little in common with the evenings before Eid.
@@ -149,6 +150,13 @@ def event_table(days: ArrayLike) -> NDArray[np.float64]:
         for event in events_on(int(day)):
             table[EVENTS.index(event), column] = 1.0
     return table
+
+
+def days_until(event: Event, day: int) -> int:
+    """In how many days an event starts that is still to come, under the name that people know; 0 while it is on.
+    Ramadan has one first day, and the week in which the cupboards are filled lies before it."""
+    parts = [one for one in EVENTS if known_as(one) == known_as(event) and one != "ramadan_eve"]
+    return next(ahead for ahead in range(LONG_AHEAD) if not set(parts).isdisjoint(events_on(day + ahead)))
 
 
 def _season_windows() -> dict[Season, list[tuple[int, int]]]:

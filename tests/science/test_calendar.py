@@ -8,6 +8,7 @@ from science.calendar import (
     SEASON_WINDOWS,
     date_of,
     day_of,
+    days_until,
     event_table,
     events_on,
     known_as,
@@ -36,6 +37,15 @@ def test_ramadan_has_four_parts_that_follow_each_other() -> None:
     assert not [e for e in events_on(start + 30) if e.startswith("ramadan")]
     assert "eid_al_fitr" in events_on(start + 30)
     assert {known_as(part) for part in parts} == {"ramadan"}
+
+
+def test_the_days_until_ramadan_end_on_its_first_day_whatever_part_of_it_is_meant() -> None:
+    start = day_of(date(2027, 2, 8))
+    for part in EVENTS:
+        if known_as(part) == "ramadan":
+            assert [days_until(part, start + n) for n in (-11, -7, -1, 0, 29)] == [11, 7, 1, 0, 0]
+    assert days_until("pay_day", day_of(date(2027, 1, 20))) == 5
+    assert days_until("pay_day", day_of(date(2027, 2, 1))) == 0
 
 
 def test_pay_day_runs_over_the_end_of_the_month() -> None:

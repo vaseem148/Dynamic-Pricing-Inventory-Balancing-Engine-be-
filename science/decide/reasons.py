@@ -12,7 +12,7 @@ from typing import get_args
 
 import numpy as np
 
-from science.calendar import EVENTS, event_table
+from science.calendar import EVENTS, days_until, event_table
 from science.catalogue.arrays import shelf
 from science.decide.review import Answers, Limits, Review, mean_of_rivals
 from science.learn.expect import nine_in_ten, reactions
@@ -258,7 +258,7 @@ class Case:
 
     def _event(self, row: int) -> tuple[str | None, float, float]:
         """The event that moves the sales of these weeks most, how much all events move them, and in how many days
-        it starts."""
+        it starts: 0 while it is on."""
         category, days = int(self.review.category[row]), self.review.days
         on = event_table(days)
         weight = np.abs(self.learned.event[category]) * on.mean(axis=1)
@@ -266,7 +266,8 @@ class Case:
         if weight[strongest] < LEAST_EVENT:
             return None, 1.0, 0.0
         lift = float(np.exp(self.learned.event[category] @ on).mean())
-        return EVENTS[strongest], lift, float(np.flatnonzero(on[strongest])[0])
+        today = int(days[0]) - 1  # the prices of tomorrow morning are made today
+        return EVENTS[strongest], lift, float(days_until(EVENTS[strongest], today))
 
     # ---------------------------------------------------------------- the rules
 

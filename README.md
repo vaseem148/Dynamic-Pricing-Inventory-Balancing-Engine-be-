@@ -218,15 +218,15 @@ unit stand on every label (Decision 245 of 2024). Prices include 5 % VAT. This i
 
 ## Measurements
 
-On a laptop (Ryzen 7 5825U) that was busy with the laboratory and the tests at the same time:
+On a laptop (Ryzen 7 5825U) that had nothing else to do:
 
 | | |
 | --- | --- |
-| First start with an empty database, until the first visitor can come in | 16 s |
-| A desk of your own, from the click to the answer | 0.6 s |
-| What the pages ask for: proposals, markdowns, lorries, price changes, products | 22, 74, 40, 38, 140 ms |
-| A night: 6,000 households shop, the model learns, and the next proposals, plans and lorries are written | 8 to 9 s |
-| Memory after three nights: web process, worker | 109 MB, 259 MB |
+| First start with an empty database, until the first visitor can come in | 3.3 s |
+| A desk of your own, from the click to the answer | 0.5 s for the first one, then 0.15 s |
+| What the pages ask for: proposals, markdowns, lorries, price changes, products | 7, 25, 12, 12, 34 ms |
+| A night: 6,000 households shop, the model learns, and the next proposals, plans and lorries are written | 2 s (1.8 to 2.9 s in six nights); 8 to 9 s beside other heavy work |
+| Memory after some nights: web process, worker | 90 to 109 MB, 220 to 259 MB |
 
 ## Security
 

@@ -261,6 +261,18 @@ def test_loyal_buyers_pay_more_and_careful_ones_less() -> None:
             assert one.drivers[0].code == code
 
 
+def test_a_reason_counts_the_days_until_ramadan_like_the_calendar_on_the_wall() -> None:
+    until = {
+        (day, driver.value)
+        for day in (FIRST_DAY, FIRST_DAY + 5)
+        for one in proposals(day=day)
+        for driver in one.drivers
+        if driver.event is not None and driver.event.startswith("ramadan")
+    }
+    # Made on the evening before: on 17 and on 22 January, for a Ramadan that begins on 8 February.
+    assert until == {(FIRST_DAY, 22.0), (FIRST_DAY + 5, 17.0)}
+
+
 def compared_product(category: int) -> int:
     here = (GOODS.category_of == category) & ~GOODS.permission & GOODS.known_value
     return int(np.flatnonzero(here)[0])
