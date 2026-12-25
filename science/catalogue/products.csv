@@ -1,0 +1,301 @@
+group,name_en,name_ar,brand,brand_ar,size,unit_price,units_per_pack,cost_fils,life_days,per_crate,tier,known_value,permission
+Arabic bread,White khubz,خبز عربي أبيض,Furnaya,فرنايا,6 pieces,piece,6,134,3,14,0,1,bread
+Arabic bread,Brown khubz,خبز عربي أسمر,Furnaya,فرنايا,6 pieces,piece,6,164,3,14,0,0,bread
+Arabic bread,Large white khubz,خبز عربي أبيض كبير,Tamra,تمرة,5 pieces,piece,5,120,3,12,-1,0,bread
+Arabic bread,Mini khubz,خبز عربي صغير,Tannoorak,تنورك,20 pieces,piece,20,209,3,12,0,0,bread
+Arabic bread,Saj bread,خبز صاج,Tannoorak,تنورك,4 pieces,piece,4,284,3,16,1,0,bread
+Arabic bread,Tandoori naan,خبز نان تنور,Tannoorak,تنورك,3 pieces,piece,3,329,3,16,1,0,bread
+Sliced bread,White sliced bread,خبز توست أبيض,Furnaya,فرنايا,600 g,100 g,6,314,5,10,0,1,bread
+Sliced bread,Milk bread,خبز توست بالحليب,Furnaya,فرنايا,450 g,100 g,4.5,344,5,10,0,0,bread
+Sliced bread,Wholemeal sliced bread,خبز توست قمح كامل,Furnaya,فرنايا,600 g,100 g,6,388,5,10,0,0,bread
+Sliced bread,White sliced bread,خبز توست أبيض,Tamra,تمرة,600 g,100 g,6,254,5,10,-1,0,bread
+Sliced bread,Seeded sourdough,خبز العجين المخمر بالبذور,Meadowra,ميدورا,500 g,100 g,5,867,4,10,1,0,bread
+Rolls and samoon,Samoon rolls,صمون,Furnaya,فرنايا,6 pieces,piece,6,209,3,12,0,1,bread
+Rolls and samoon,Burger buns,خبز برجر,Furnaya,فرنايا,6 pieces,piece,6,329,5,10,0,0,bread
+Rolls and samoon,Hot dog rolls,خبز هوت دوغ,Furnaya,فرنايا,6 pieces,piece,6,314,5,10,0,0,bread
+Rolls and samoon,Whole wheat samoon,صمون قمح كامل,Tannoorak,تنورك,6 pieces,piece,6,254,3,12,0,0,bread
+Rolls and samoon,Mini rolls,خبز صغير,Tamra,تمرة,10 pieces,piece,10,236,3,12,-1,0,bread
+Croissants and pastries,Butter croissant,كرواسون بالزبدة,Furnaya,فرنايا,4 pieces,piece,4,448,3,12,0,1,
+Croissants and pastries,Cheese croissant,كرواسون بالجبن,Furnaya,فرنايا,4 pieces,piece,4,523,3,12,0,0,
+Croissants and pastries,Zaatar manakish,مناقيش زعتر,Tannoorak,تنورك,2 pieces,piece,2,359,2,14,0,0,
+Croissants and pastries,Cheese fatayer,فطائر بالجبن,Tannoorak,تنورك,4 pieces,piece,4,568,2,12,1,0,
+Croissants and pastries,Chocolate puff,معجنات بالشوكولاتة,Tamra,تمرة,3 pieces,piece,3,344,3,14,-1,0,
+Cakes and muffins,Vanilla cup cakes,كب كيك فانيليا,Furnaya,فرنايا,6 pieces,piece,6,508,8,12,0,1,
+Cakes and muffins,Marble cake,كيك رخامي,Furnaya,فرنايا,400 g,100 g,4,762,8,10,0,0,
+Cakes and muffins,Blueberry muffins,مافن بالتوت الأزرق,Meadowra,ميدورا,4 pieces,piece,4,926,6,10,1,0,
+Cakes and muffins,Date cake,كيك التمر,Tamra,تمرة,400 g,100 g,4,654,8,10,-1,0,
+Cakes and muffins,Basbousa,بسبوسة,Tannoorak,تنورك,350 g,100 g,3.5,807,6,12,0,0,
+Fresh milk,Full fat milk,حليب كامل الدسم,Halooba,حلوبة,1 L,L,1,448,7,12,0,1,dairy
+Fresh milk,Low fat milk,حليب قليل الدسم,Halooba,حلوبة,1 L,L,1,448,7,12,0,0,dairy
+Fresh milk,Full fat milk,حليب كامل الدسم,Halooba,حلوبة,2 L,L,2,809,7,6,0,0,dairy
+Fresh milk,Full fat milk,حليب كامل الدسم,Tamra,تمرة,1 L,L,1,396,7,12,-1,0,dairy
+Fresh milk,Organic milk,حليب عضوي,Meadowra,ميدورا,1 L,L,1,960,7,12,1,0,dairy
+Fresh milk,Camel milk,حليب الإبل,Meadowra,ميدورا,500 ml,L,0.5,685,7,20,1,0,dairy
+Laban,Laban full cream,لبن كامل الدسم,Halooba,حلوبة,1 L,L,1,430,10,12,0,1,dairy
+Laban,Laban low fat,لبن قليل الدسم,Halooba,حلوبة,1 L,L,1,430,10,12,0,0,dairy
+Laban,Laban up,لبن عيران,Labanoor,لبنور,200 ml,100 ml,2,120,10,40,0,0,dairy
+Laban,Laban full cream,لبن كامل الدسم,Tamra,تمرة,1 L,L,1,379,10,12,-1,0,dairy
+Laban,Mint laban,لبن بالنعناع,Labanoor,لبنور,500 ml,L,0.5,293,10,20,1,0,dairy
+Yoghurt,Fresh yoghurt,زبادي طازج,Halooba,حلوبة,1 kg,kg,1,547,12,10,0,1,dairy
+Yoghurt,Fresh yoghurt,زبادي طازج,Halooba,حلوبة,170 g,100 g,1.7,120,12,48,0,0,dairy
+Yoghurt,Low fat yoghurt,زبادي قليل الدسم,Halooba,حلوبة,1 kg,kg,1,547,12,10,0,0,dairy
+Yoghurt,Greek style yoghurt,زبادي يوناني,Labanoor,لبنور,400 g,100 g,4,792,14,18,1,0,dairy
+Yoghurt,Strawberry yoghurt,زبادي بالفراولة,Labanoor,لبنور,4 x 120 g,100 g,4.8,499,12,16,0,0,dairy
+Yoghurt,Fresh yoghurt,زبادي طازج,Tamra,تمرة,1 kg,kg,1,465,12,10,-1,0,dairy
+Labneh and fresh cheese,Labneh,لبنة,Labanoor,لبنور,400 g,100 g,4,740,14,18,0,1,dairy
+Labneh and fresh cheese,Labneh with olive oil,لبنة بزيت الزيتون,Labanoor,لبنور,350 g,100 g,3.5,929,14,18,1,0,dairy
+Labneh and fresh cheese,Halloumi,جبنة حلوم,Labanoor,لبنور,200 g,100 g,2,960,14,24,0,0,dairy
+Labneh and fresh cheese,Akkawi cheese,جبنة عكاوي,Halooba,حلوبة,250 g,100 g,2.5,823,10,20,0,0,dairy
+Labneh and fresh cheese,Cream cheese,جبنة كريمية,Halooba,حلوبة,300 g,100 g,3,861,14,24,0,0,dairy
+Labneh and fresh cheese,Labneh,لبنة,Tamra,تمرة,500 g,100 g,5,775,14,16,-1,0,dairy
+Eggs,"White eggs, large",بيض أبيض كبير,Sahlaya,سهلايا,30 pieces,piece,30,1373,14,5,0,1,eggs
+Eggs,"White eggs, medium",بيض أبيض وسط,Sahlaya,سهلايا,15 pieces,piece,15,740,14,10,0,0,eggs
+Eggs,Brown eggs,بيض بني,Sahlaya,سهلايا,6 pieces,piece,6,448,14,24,0,0,eggs
+Eggs,Free range eggs,بيض دجاج حر,Meadowra,ميدورا,10 pieces,piece,10,1098,14,14,1,0,eggs
+Eggs,"White eggs, medium",بيض أبيض وسط,Tamra,تمرة,30 pieces,piece,30,1205,14,5,-1,0,eggs
+Fresh chicken,Whole chicken,دجاج كامل,Sahlaya,سهلايا,1 kg,kg,1,1329,5,8,0,1,poultry
+Fresh chicken,Chicken breast fillet,صدور دجاج فيليه,Sahlaya,سهلايا,500 g,kg,0.5,1292,5,14,0,0,poultry
+Fresh chicken,Chicken drumsticks,أفخاذ دجاج,Sahlaya,سهلايا,900 g,kg,0.9,1056,5,10,0,0,poultry
+Fresh chicken,Minced chicken,دجاج مفروم,Sahlaya,سهلايا,400 g,kg,0.4,937,4,16,0,0,poultry
+Fresh chicken,Whole chicken,دجاج كامل,Tamra,تمرة,1 kg,kg,1,1155,5,8,-1,0,poultry
+Fresh chicken,Corn fed chicken,دجاج متغذ على الذرة,Barrani Farms,مزارع براني,1.2 kg,kg,1.2,2351,5,8,1,0,poultry
+Beef and veal,Minced beef,لحم بقر مفروم,Barrani Farms,مزارع براني,400 g,kg,0.4,1261,4,16,0,1,
+Beef and veal,Beef cubes,مكعبات لحم بقر,Barrani Farms,مزارع براني,500 g,kg,0.5,1874,4,14,0,0,
+Beef and veal,Veal cutlets,شرائح لحم عجل,Barrani Farms,مزارع براني,350 g,kg,0.35,2382,4,14,1,0,
+Beef and veal,Minced beef,لحم بقر مفروم,Tamra,تمرة,500 g,kg,0.5,1360,4,14,-1,0,
+Beef and veal,Rib eye steak,ستيك ريب آي,Barrani Farms,مزارع براني,300 g,kg,0.3,3063,5,14,1,0,
+Lamb and mutton,Lamb cubes,مكعبات لحم غنم,Barrani Farms,مزارع براني,500 g,kg,0.5,2488,4,14,0,1,
+Lamb and mutton,Minced lamb,لحم غنم مفروم,Barrani Farms,مزارع براني,400 g,kg,0.4,1973,4,16,0,0,
+Lamb and mutton,Lamb chops,ريش غنم,Barrani Farms,مزارع براني,450 g,kg,0.45,3169,4,14,1,0,
+Lamb and mutton,Mutton with bone,لحم ضأن بالعظم,Tamra,تمرة,900 g,kg,0.9,2927,4,10,-1,0,
+Fish and prawns,"Seabass, cleaned",سمك سيباس منظف,Shabakna,شبكنا,400 g,kg,0.4,1700,3,12,0,1,
+Fish and prawns,Hammour fillet,فيليه هامور,Shabakna,شبكنا,350 g,kg,0.35,2692,3,14,1,0,
+Fish and prawns,Kingfish steaks,شرائح سمك كنعد,Shabakna,شبكنا,450 g,kg,0.45,2232,3,12,0,0,
+Fish and prawns,"Prawns, peeled",روبيان مقشر,Shabakna,شبكنا,300 g,kg,0.3,2041,3,16,0,0,
+Fish and prawns,Tilapia fillet,فيليه بلطي,Tamra,تمرة,400 g,kg,0.4,1223,3,14,-1,0,
+Marinated and kebab,Shish tawook,شيش طاووق,Sahlaya,سهلايا,500 g,kg,0.5,1465,5,14,0,1,
+Marinated and kebab,Lamb kofta,كفتة غنم,Barrani Farms,مزارع براني,400 g,kg,0.4,1905,4,14,1,0,
+Marinated and kebab,Beef shawarma strips,شاورما لحم,Barrani Farms,مزارع براني,400 g,kg,0.4,1738,5,14,0,0,
+Marinated and kebab,Tandoori chicken wings,أجنحة دجاج تندوري,Sahlaya,سهلايا,600 g,kg,0.6,1210,5,12,0,0,
+Marinated and kebab,Chicken burger patties,برجر دجاج,Tamra,تمرة,4 pieces,piece,4,1019,6,16,-1,0,
+Salad leaves and herbs,Coriander and parsley,كزبرة وبقدونس,Waraqna,ورقنا,100 g,100 g,1,171,3,30,0,1,
+Salad leaves and herbs,Rocca,جرجير,Waraqna,ورقنا,125 g,100 g,1.25,202,3,28,0,0,
+Salad leaves and herbs,Mixed salad leaves,أوراق سلطة مشكلة,Waraqna,ورقنا,150 g,100 g,1.5,555,5,18,0,0,
+Salad leaves and herbs,Baby spinach,سبانخ صغيرة,Waraqna,ورقنا,200 g,100 g,2,652,5,16,1,0,
+Salad leaves and herbs,Fresh mint,نعناع طازج,Tamra,تمرة,100 g,100 g,1,140,4,30,-1,0,
+Salad leaves and herbs,"Iceberg lettuce, cut",خس آيسبرغ مقطع,Tamra,تمرة,250 g,100 g,2.5,369,5,16,-1,0,
+Berries and grapes,Strawberries,فراولة,Tootana,توتانا,250 g,100 g,2.5,617,4,16,0,1,
+Berries and grapes,Blueberries,توت أزرق,Tootana,توتانا,125 g,100 g,1.25,804,7,24,0,0,
+Berries and grapes,Raspberries,توت أحمر,Tootana,توتانا,125 g,100 g,1.25,962,4,24,1,0,
+Berries and grapes,Seedless red grapes,عنب أحمر بدون بذور,Tamra,تمرة,500 g,100 g,5,741,7,12,-1,0,
+Berries and grapes,Pomegranate seeds,حب رمان,Tootana,توتانا,200 g,100 g,2,838,4,20,1,0,
+Cut fruit,"Watermelon, cut",بطيخ مقطع,Tamra,تمرة,500 g,100 g,5,527,3,12,-1,1,
+Cut fruit,Mixed fruit cup,كوب فواكه مشكلة,Waraqna,ورقنا,300 g,100 g,3,804,3,18,0,0,
+Cut fruit,Pineapple chunks,أناناس مقطع,Waraqna,ورقنا,350 g,100 g,3.5,714,4,16,0,0,
+Cut fruit,Mango cubes,مانجو مقطع,Waraqna,ورقنا,300 g,100 g,3,977,3,18,1,0,
+Hummus and mezze,Hummus,حمص,Hommosna,حمصنا,250 g,100 g,2.5,527,8,24,0,1,
+Hummus and mezze,Moutabal,متبل,Hommosna,حمصنا,250 g,100 g,2.5,574,8,24,0,0,
+Hummus and mezze,Tabbouleh,تبولة,Hommosna,حمصنا,250 g,100 g,2.5,679,3,20,0,0,
+Hummus and mezze,Stuffed vine leaves,ورق عنب محشي,Hommosna,حمصنا,300 g,100 g,3,1024,7,18,1,0,
+Hummus and mezze,Hummus,حمص,Tamra,تمرة,400 g,100 g,4,667,8,16,-1,0,
+Hummus and mezze,Muhammara,محمرة,Hommosna,حمصنا,200 g,100 g,2,741,8,24,1,0,
+Sandwiches and ready meals,Halloumi sandwich,سندويش حلوم,Zuwadina,زوادينا,1 piece,piece,1,776,2,18,0,1,
+Sandwiches and ready meals,Chicken club sandwich,سندويش كلوب دجاج,Zuwadina,زوادينا,1 piece,piece,1,928,2,18,0,0,
+Sandwiches and ready meals,Falafel wrap,راب فلافل,Zuwadina,زوادينا,1 piece,piece,1,679,2,18,-1,0,
+Sandwiches and ready meals,Chicken biryani meal,وجبة برياني دجاج,Zuwadina,زوادينا,400 g,100 g,4,1148,4,12,0,0,
+Sandwiches and ready meals,Lentil soup,شوربة عدس,Zuwadina,زوادينا,450 g,100 g,4.5,853,5,12,0,0,
+Sandwiches and ready meals,Grilled salmon meal,وجبة سلمون مشوي,Zuwadina,زوادينا,350 g,100 g,3.5,1858,3,12,1,0,
+Basmati and other rice,Long grain basmati,أرز بسمتي طويل الحبة,Basmira,بسميرا,5 kg,kg,5,3336,0,4,0,1,rice
+Basmati and other rice,Long grain basmati,أرز بسمتي طويل الحبة,Basmira,بسميرا,2 kg,kg,2,1522,0,10,0,0,rice
+Basmati and other rice,Aged basmati,أرز بسمتي معتق,Basmira,بسميرا,5 kg,kg,5,4673,0,4,1,0,rice
+Basmati and other rice,Basmati rice,أرز بسمتي,Tamra,تمرة,5 kg,kg,5,2783,0,4,-1,0,rice
+Basmati and other rice,Egyptian rice,أرز مصري,Rahaya Mills,مطاحن رحايا,1 kg,kg,1,538,0,18,0,0,rice
+Basmati and other rice,Jasmine rice,أرز ياسمين,Basmira,بسميرا,2 kg,kg,2,1332,0,10,0,0,rice
+Flour and semolina,All purpose flour,طحين متعدد الاستعمالات,Rahaya Mills,مطاحن رحايا,2 kg,kg,2,557,0,10,0,1,wheat
+Flour and semolina,Chapati flour,طحين جباتي,Rahaya Mills,مطاحن رحايا,5 kg,kg,5,1184,0,4,0,0,wheat
+Flour and semolina,All purpose flour,طحين متعدد الاستعمالات,Tamra,تمرة,2 kg,kg,2,464,0,10,-1,0,wheat
+Flour and semolina,Fine semolina,سميد ناعم,Rahaya Mills,مطاحن رحايا,1 kg,kg,1,408,0,18,0,0,wheat
+Lentils and chickpeas,Red lentils,عدس أحمر,Rahaya Mills,مطاحن رحايا,1 kg,kg,1,649,0,18,0,1,legumes
+Lentils and chickpeas,Chickpeas,حمص حب,Rahaya Mills,مطاحن رحايا,1 kg,kg,1,739,0,18,0,0,legumes
+Lentils and chickpeas,Toor dal,عدس تور دال,Rahaya Mills,مطاحن رحايا,1 kg,kg,1,779,0,18,0,0,legumes
+Lentils and chickpeas,Green lentils,عدس أخضر,Tamra,تمرة,800 g,kg,0.8,557,0,20,-1,0,legumes
+Lentils and chickpeas,Moong dal,ماش مقشر,Rahaya Mills,مطاحن رحايا,1 kg,kg,1,705,0,18,0,0,legumes
+Pasta and noodles,Spaghetti,سباغيتي,Casa Lunetta,كازا لونيتا,500 g,kg,0.5,464,0,24,0,1,
+Pasta and noodles,Penne,معكرونة بيني,Casa Lunetta,كازا لونيتا,500 g,kg,0.5,464,0,22,0,0,
+Pasta and noodles,Spaghetti,سباغيتي,Tamra,تمرة,400 g,kg,0.4,278,0,28,-1,0,
+Pasta and noodles,Vermicelli,شعيرية,Tamra,تمرة,400 g,kg,0.4,260,0,28,-1,0,
+Pasta and noodles,"Instant noodles, chicken",نودلز سريعة بالدجاج,Zuwadina,زوادينا,5 x 70 g,100 g,3.5,590,0,16,0,0,
+Pasta and noodles,Lasagne sheets,شرائح لازانيا,Casa Lunetta,كازا لونيتا,500 g,kg,0.5,813,0,20,1,0,
+Oats and breakfast cereal,Corn flakes,رقائق الذرة,Morning Dune,كثيب الصباح,500 g,100 g,5,1076,0,12,0,1,
+Oats and breakfast cereal,Rolled oats,شوفان,Morning Dune,كثيب الصباح,1 kg,100 g,10,1169,0,12,0,0,
+Oats and breakfast cereal,Chocolate rice pops,حبوب الأرز بالشوكولاتة,Morning Dune,كثيب الصباح,375 g,100 g,3.75,1258,0,12,0,0,
+Oats and breakfast cereal,Date and nut granola,جرانولا بالتمر والمكسرات,Morning Dune,كثيب الصباح,400 g,100 g,4,1744,0,14,1,0,
+Oats and breakfast cereal,Rolled oats,شوفان,Tamra,تمرة,500 g,100 g,5,538,0,20,-1,0,
+Cooking oil,Sunflower oil,زيت دوار الشمس,Shamsoora,شمسورة,1.5 L,L,1.5,1390,0,9,0,1,cooking_oil
+Cooking oil,Sunflower oil,زيت دوار الشمس,Shamsoora,شمسورة,3 L,L,3,2603,0,4,0,0,cooking_oil
+Cooking oil,Sunflower oil,زيت دوار الشمس,Tamra,تمرة,1.5 L,L,1.5,1210,0,9,-1,0,cooking_oil
+Cooking oil,Corn oil,زيت الذرة,Shamsoora,شمسورة,1.5 L,L,1.5,1683,0,9,0,0,cooking_oil
+Cooking oil,Canola oil,زيت الكانولا,Shamsoora,شمسورة,1.8 L,L,1.8,1943,0,8,1,0,cooking_oil
+Olive oil,Extra virgin olive oil,زيت زيتون بكر ممتاز,Karm Olivar,كرم أوليفار,500 ml,L,0.5,2383,0,15,0,1,
+Olive oil,Extra virgin olive oil,زيت زيتون بكر ممتاز,Karm Olivar,كرم أوليفار,1 L,L,1,4250,0,9,0,0,
+Olive oil,Pomace olive oil,زيت ثفل الزيتون,Tamra,تمرة,500 ml,L,0.5,1463,0,15,-1,0,
+Olive oil,First cold press olive oil,زيت زيتون عصرة أولى,Karm Olivar,كرم أوليفار,250 ml,L,0.25,2017,0,24,1,0,
+Ghee,Pure cow ghee,سمن بقري صاف,Samnoora,سمنورة,800 g,kg,0.8,3443,0,15,0,1,
+Ghee,Pure cow ghee,سمن بقري صاف,Samnoora,سمنورة,400 g,kg,0.4,1870,0,24,0,0,
+Ghee,Vegetable ghee,سمن نباتي,Tamra,تمرة,900 g,kg,0.9,1316,0,15,-1,0,
+Ghee,Camel ghee,سمن الإبل,Samnoora,سمنورة,250 g,kg,0.25,4396,0,30,1,0,
+Sugar,Fine white sugar,سكر أبيض ناعم,Qasaba,قصبة,2 kg,kg,2,583,0,10,0,1,sugar
+Sugar,Fine white sugar,سكر أبيض ناعم,Qasaba,قصبة,5 kg,kg,5,1375,0,4,0,0,sugar
+Sugar,White sugar,سكر أبيض,Tamra,تمرة,2 kg,kg,2,495,0,10,-1,0,sugar
+Sugar,Brown sugar,سكر بني,Qasaba,قصبة,500 g,kg,0.5,550,0,24,1,0,sugar
+Sugar,Sugar cubes,مكعبات سكر,Qasaba,قصبة,500 g,kg,0.5,436,0,24,0,0,sugar
+Salt and spices,Table salt,ملح طعام,Tamra,تمرة,700 g,100 g,7,165,0,24,-1,1,
+Salt and spices,Turmeric powder,كركم مطحون,Bahar Lane,زقاق البهار,200 g,100 g,2,477,0,40,0,0,
+Salt and spices,Biryani spice mix,بهارات برياني,Bahar Lane,زقاق البهار,60 g,100 g,0.6,385,0,60,0,0,
+Salt and spices,Baharat,بهارات مشكلة,Bahar Lane,زقاق البهار,100 g,100 g,1,583,0,48,0,0,
+Salt and spices,"Black pepper, ground",فلفل أسود مطحون,Bahar Lane,زقاق البهار,100 g,100 g,1,770,0,48,0,0,
+Salt and spices,Saffron,زعفران,Bahar Lane,زقاق البهار,1 g,g,1,1610,0,90,1,0,
+Tomato paste and tomatoes,Tomato paste,معجون طماطم,Tamatina,طماطينا,8 x 135 g,100 g,10.8,951,0,10,0,1,
+Tomato paste and tomatoes,Tomato paste,معجون طماطم,Tamatina,طماطينا,400 g,100 g,4,392,0,24,0,0,
+Tomato paste and tomatoes,Chopped tomatoes,طماطم مقطعة,Casa Lunetta,كازا لونيتا,400 g,100 g,4,406,0,24,1,0,
+Tomato paste and tomatoes,Tomato paste,معجون طماطم,Tamra,تمرة,400 g,100 g,4,307,0,24,-1,0,
+Tomato paste and tomatoes,"Pasta sauce, basil",صلصة معكرونة بالريحان,Casa Lunetta,كازا لونيتا,350 g,100 g,3.5,784,0,18,0,0,
+Tuna,Light tuna in oil,تونة خفيفة بالزيت,Bahriyat,بحريات,3 x 170 g,100 g,5.1,1223,0,16,0,1,
+Tuna,Light tuna in water,تونة خفيفة بالماء,Bahriyat,بحريات,170 g,100 g,1.7,443,0,48,0,0,
+Tuna,Light tuna in oil,تونة خفيفة بالزيت,Tamra,تمرة,170 g,100 g,1.7,337,0,48,-1,0,
+Tuna,White tuna in olive oil,تونة بيضاء بزيت الزيتون,Bahriyat,بحريات,160 g,100 g,1.6,814,0,48,1,0,
+Tuna,Sardines in tomato sauce,سردين بصلصة الطماطم,Bahriyat,بحريات,125 g,100 g,1.25,290,0,60,0,0,
+Foul and beans,Foul medames,فول مدمس,Foulna,فولنا,400 g,100 g,4,269,0,24,0,1,legumes
+Foul and beans,Foul with cumin,فول بالكمون,Foulna,فولنا,400 g,100 g,4,307,0,24,0,0,legumes
+Foul and beans,Chickpeas in brine,حمص بالماء والملح,Foulna,فولنا,400 g,100 g,4,290,0,24,0,0,legumes
+Foul and beans,Red kidney beans,فاصوليا حمراء,Tamra,تمرة,400 g,100 g,4,221,0,24,-1,0,legumes
+Foul and beans,Baked beans,فاصوليا بصلصة الطماطم,Foulna,فولنا,415 g,100 g,4.15,375,0,24,1,0,legumes
+Tahina and halawa,Tahina,طحينة,Simsimna,سمسمنا,400 g,100 g,4,1056,0,20,0,1,
+Tahina and halawa,"Halawa, plain",حلاوة سادة,Simsimna,سمسمنا,400 g,100 g,4,1019,0,20,0,0,
+Tahina and halawa,Halawa with pistachio,حلاوة بالفستق,Simsimna,سمسمنا,400 g,100 g,4,1533,0,20,1,0,
+Tahina and halawa,Tahina,طحينة,Tamra,تمرة,300 g,100 g,3,699,0,24,-1,0,
+Ketchup and mayonnaise,Tomato ketchup,كاتشب,Tamatina,طماطينا,600 g,100 g,6,746,0,16,0,1,
+Ketchup and mayonnaise,Mayonnaise,مايونيز,Tamatina,طماطينا,500 ml,100 ml,5,988,0,18,0,0,
+Ketchup and mayonnaise,Tomato ketchup,كاتشب,Tamra,تمرة,500 g,100 g,5,474,0,18,-1,0,
+Ketchup and mayonnaise,Garlic sauce,صلصة ثوم,Hommosna,حمصنا,300 ml,100 ml,3,801,0,24,1,0,
+Ketchup and mayonnaise,Hot sauce,صلصة حارة,Tamatina,طماطينا,250 ml,100 ml,2.5,511,0,30,0,0,
+Water,Drinking water,مياه شرب,Rasheel,رشيل,6 x 1.5 L,L,9,757,0,3,0,1,
+Water,Drinking water,مياه شرب,Rasheel,رشيل,12 x 500 ml,L,6,655,0,4,0,0,
+Water,Drinking water,مياه شرب,Tamra,تمرة,6 x 1.5 L,L,9,589,0,3,-1,0,
+Water,Drinking water,مياه شرب,Rasheel,رشيل,1.5 L,L,1.5,165,0,12,0,0,
+Water,Low sodium water,مياه قليلة الصوديوم,Jadwala,جدولا,12 x 330 ml,L,3.96,955,0,5,1,0,
+Water,Sparkling water,مياه غازية,Jadwala,جدولا,750 ml,L,0.75,477,0,12,1,0,
+Juice,Orange juice,عصير برتقال,Aseerna,عصيرنا,1 L,L,1,625,0,12,0,1,
+Juice,Apple juice,عصير تفاح,Aseerna,عصيرنا,1 L,L,1,576,0,12,0,0,
+Juice,Mango nectar,نكتار المانجو,Aseerna,عصيرنا,1 L,L,1,523,0,12,0,0,
+Juice,Mixed fruit juice,عصير فواكه مشكلة,Aseerna,عصيرنا,6 x 180 ml,L,1.08,494,0,12,0,0,
+Juice,Pressed pomegranate juice,عصير رمان معصور,Tootana,توتانا,750 ml,L,0.75,1248,0,12,1,0,
+Juice,Orange juice drink,شراب البرتقال,Tamra,تمرة,1.5 L,L,1.5,392,0,9,-1,0,
+Soft drinks,Cola,كولا,Fizzora,فيزورا,6 x 330 ml,L,1.98,938,0,8,0,1,
+Soft drinks,Cola,كولا,Fizzora,فيزورا,2.25 L,L,2.25,560,0,6,0,0,
+Soft drinks,Lemon and lime,ليمون ولايم,Fizzora,فيزورا,6 x 330 ml,L,1.98,938,0,8,0,0,
+Soft drinks,Orange soda,صودا البرتقال,Fizzora,فيزورا,2.25 L,L,2.25,560,0,6,0,0,
+Soft drinks,Cola,كولا,Tamra,تمرة,2 L,L,2,379,0,6,-1,0,
+Soft drinks,Ginger ale,جنجر إيل,Jadwala,جدولا,4 x 330 ml,L,1.32,1086,0,10,1,0,
+Ramadan drinks,Mixed fruit cordial,شراب فواكه مركز,Iftarna,إفطارنا,710 ml,L,0.71,853,0,12,0,1,
+Ramadan drinks,Rose syrup,شراب الورد,Iftarna,إفطارنا,700 ml,L,0.7,691,0,12,0,0,
+Ramadan drinks,Qamardeen apricot drink,شراب قمر الدين,Iftarna,إفطارنا,1 L,L,1,741,0,12,0,0,
+Ramadan drinks,Tamarind drink,شراب التمر الهندي,Iftarna,إفطارنا,1 L,L,1,741,0,12,1,0,
+Ramadan drinks,Orange drink powder,بودرة شراب البرتقال,Tamra,تمرة,1.5 kg,kg,1.5,1511,0,9,-1,0,
+Iced tea and malt drinks,Peach iced tea,شاي مثلج بالخوخ,Fizzora,فيزورا,1.5 L,L,1.5,543,0,9,0,1,
+Iced tea and malt drinks,Lemon iced tea,شاي مثلج بالليمون,Fizzora,فيزورا,320 ml,100 ml,3.2,214,0,24,0,0,
+Iced tea and malt drinks,Apple malt drink,شراب الشعير بالتفاح,Maltaya,مالتايا,6 x 330 ml,L,1.98,1284,0,8,0,0,
+Iced tea and malt drinks,Classic malt drink,شراب الشعير الكلاسيكي,Maltaya,مالتايا,330 ml,100 ml,3.3,247,0,24,1,0,
+Iced tea and malt drinks,Pomegranate malt drink,شراب الشعير بالرمان,Maltaya,مالتايا,6 x 330 ml,L,1.98,1284,0,8,1,0,
+Black tea,Black tea bags,أكياس شاي أسود,Kettle Road,طريق الغلاية,100 bags,piece,100,943,0,18,0,1,
+Black tea,Loose black tea,شاي أسود سائب,Kettle Road,طريق الغلاية,400 g,100 g,4,1132,0,16,0,0,
+Black tea,Black tea bags,أكياس شاي أسود,Tamra,تمرة,100 bags,piece,100,691,0,18,-1,0,
+Black tea,Earl Grey tea bags,أكياس شاي إيرل جراي,Kettle Road,طريق الغلاية,50 bags,piece,50,1041,0,24,1,0,
+Black tea,Mint green tea bags,أكياس شاي أخضر بالنعناع,Kettle Road,طريق الغلاية,50 bags,piece,50,880,0,24,0,0,
+Karak,"Karak mix, cardamom",كرك بالهيل,Karakna,كركنا,10 sachets,piece,10,915,0,20,0,1,
+Karak,"Karak mix, saffron",كرك بالزعفران,Karakna,كركنا,10 sachets,piece,10,1195,0,20,1,0,
+Karak,"Karak mix, ginger",كرك بالزنجبيل,Karakna,كركنا,10 sachets,piece,10,915,0,20,0,0,
+Karak,Karak tea dust,شاي كرك ناعم,Tamra,تمرة,500 g,100 g,5,804,0,14,-1,0,
+Arabic coffee,Arabic coffee with cardamom,قهوة عربية بالهيل,Majlis Roast,محمصة المجلس,250 g,100 g,2.5,1385,0,24,0,1,
+Arabic coffee,"Arabic coffee, light roast",قهوة عربية شقراء,Majlis Roast,محمصة المجلس,500 g,100 g,5,2429,0,14,0,0,
+Arabic coffee,Arabic coffee with saffron,قهوة عربية بالزعفران,Majlis Roast,محمصة المجلس,250 g,100 g,2.5,2016,0,24,1,0,
+Arabic coffee,Turkish coffee,قهوة تركية,Bunnaya,بنايا,200 g,100 g,2,1006,0,28,0,0,
+Instant coffee,Instant coffee,قهوة سريعة التحضير,Bunnaya,بنايا,190 g,100 g,1.9,2079,0,18,0,1,
+Instant coffee,Instant coffee,قهوة سريعة التحضير,Bunnaya,بنايا,95 g,100 g,0.95,1183,0,28,0,0,
+Instant coffee,3 in 1 coffee,قهوة ٣ في ١,Bunnaya,بنايا,24 sachets,piece,24,1230,0,16,0,0,
+Instant coffee,Instant coffee,قهوة سريعة التحضير,Tamra,تمرة,200 g,100 g,2,1546,0,18,-1,0,
+Instant coffee,Gold instant coffee,قهوة ذهبية سريعة التحضير,Bunnaya,بنايا,100 g,100 g,1,2331,0,24,1,0,
+Evaporated milk and creamer,Evaporated milk,حليب مبخر,Halooba,حلوبة,170 g,100 g,1.7,142,0,48,0,1,
+Evaporated milk and creamer,Evaporated milk,حليب مبخر,Halooba,حلوبة,410 g,100 g,4.1,300,0,24,0,0,
+Evaporated milk and creamer,Evaporated milk,حليب مبخر,Tamra,تمرة,410 g,100 g,4.1,249,0,24,-1,0,
+Evaporated milk and creamer,Sweetened condensed milk,حليب مكثف محلى,Halooba,حلوبة,397 g,100 g,3.97,438,0,24,0,0,
+Evaporated milk and creamer,Coffee creamer,مبيض قهوة,Bunnaya,بنايا,400 g,100 g,4,880,0,18,0,0,
+Dates,Khalas dates,تمر خلاص,Nakhoora,نخورة,1 kg,kg,1,1216,0,10,0,1,
+Dates,Sukkari dates,تمر سكري,Nakhoora,نخورة,800 g,kg,0.8,1615,0,12,0,0,
+Dates,Medjool dates,تمر مجدول,Nakhoora,نخورة,500 g,kg,0.5,2130,0,18,1,0,
+Dates,Fard dates,تمر فرض,Tamra,تمرة,1 kg,kg,1,850,0,10,-1,0,
+Dates,Date paste,عجينة التمر,Nakhoora,نخورة,900 g,kg,0.9,789,0,12,0,0,
+Dates,Dates filled with almonds,تمر محشو باللوز,Nakhoora,نخورة,400 g,kg,0.4,1798,0,18,1,0,
+Gift boxes,Date gift box,علبة تمور هدايا,Hadiya House,بيت الهدية,500 g,100 g,5,3044,0,10,0,1,
+Gift boxes,Chocolate gift box,علبة شوكولاتة هدايا,Hadiya House,بيت الهدية,400 g,100 g,4,3809,0,10,0,0,
+Gift boxes,Maamoul gift box,علبة معمول هدايا,Hadiya House,بيت الهدية,600 g,100 g,6,2739,0,10,0,0,
+Gift boxes,Baklava gift box,علبة بقلاوة هدايا,Hadiya House,بيت الهدية,750 g,100 g,7.5,4873,0,8,1,0,
+Chocolate and biscuits,Milk chocolate bar,لوح شوكولاتة بالحليب,Kakawna,كاكاونا,100 g,100 g,1,411,0,40,0,1,
+Chocolate and biscuits,"Dark chocolate, sea salt",شوكولاتة داكنة بملح البحر,Kakawna,كاكاونا,100 g,100 g,1,606,0,40,1,0,
+Chocolate and biscuits,Pistachio chocolate bar,شوكولاتة بالفستق,Kakawna,كاكاونا,120 g,100 g,1.2,1067,0,30,1,0,
+Chocolate and biscuits,Digestive biscuits,بسكويت دايجستف,Biskoota,بسكوتة,400 g,100 g,4,457,0,20,0,0,
+Chocolate and biscuits,Chocolate sandwich biscuits,بسكويت محشو بالشوكولاتة,Biskoota,بسكوتة,12 x 38 g,100 g,4.56,606,0,14,0,0,
+Chocolate and biscuits,Tea biscuits,بسكويت الشاي,Tamra,تمرة,300 g,100 g,3,241,0,24,-1,0,
+Crisps and popcorn,"Potato crisps, salted",رقائق بطاطس مملحة,Krunchaya,كرنشايا,165 g,100 g,1.65,424,0,18,0,1,
+Crisps and popcorn,"Potato crisps, chilli",رقائق بطاطس بالفلفل,Krunchaya,كرنشايا,165 g,100 g,1.65,424,0,18,0,0,
+Crisps and popcorn,"Corn puffs, cheese",مقرمشات الذرة بالجبن,Krunchaya,كرنشايا,20 x 14 g,100 g,2.8,640,0,8,0,0,
+Crisps and popcorn,"Potato crisps, salted",رقائق بطاطس مملحة,Tamra,تمرة,150 g,100 g,1.5,289,0,18,-1,0,
+Crisps and popcorn,"Popcorn, sea salt",فشار بملح البحر,Krunchaya,كرنشايا,90 g,100 g,0.9,545,0,16,1,0,
+Nuts and seeds,"Mixed nuts, roasted",مكسرات مشكلة محمصة,Nutoora,نتورا,300 g,100 g,3,1521,0,20,0,1,
+Nuts and seeds,"Cashews, salted",كاجو مملح,Nutoora,نتورا,250 g,100 g,2.5,1615,0,24,0,0,
+Nuts and seeds,"Almonds, raw",لوز نيء,Nutoora,نتورا,500 g,100 g,5,2252,0,16,1,0,
+Nuts and seeds,"Pistachios, roasted",فستق محمص,Nutoora,نتورا,250 g,100 g,2.5,2042,0,24,1,0,
+Nuts and seeds,Sunflower seeds,بذور دوار الشمس,Tamra,تمرة,200 g,100 g,2,396,0,30,-1,0,
+Washing powder and liquid,Washing powder,مسحوق غسيل,Fawhana,فوحانا,5 kg,kg,5,3404,0,4,0,1,
+Washing powder and liquid,Washing powder,مسحوق غسيل,Tamra,تمرة,5 kg,kg,5,2488,0,4,-1,0,
+Washing powder and liquid,Washing liquid,سائل غسيل,Fawhana,فوحانا,2.8 L,L,2.8,3063,0,6,0,0,
+Washing powder and liquid,Fabric softener,منعم أقمشة,Fawhana,فوحانا,3 L,L,3,1942,0,6,0,0,
+Washing powder and liquid,Abaya shampoo,شامبو العبايات,Fawhana,فوحانا,2 L,L,2,1769,0,8,1,0,
+Washing up,Washing up liquid,سائل غسيل الأطباق,Raghwana,رغوانا,1 L,L,1,746,0,12,0,1,
+Washing up,Washing up liquid,سائل غسيل الأطباق,Tamra,تمرة,1 L,L,1,511,0,12,-1,0,
+Washing up,Dishwasher tablets,أقراص غسالة الأطباق,Raghwana,رغوانا,40 pieces,piece,40,2655,0,12,1,0,
+Washing up,Scouring sponges,إسفنج جلي,Raghwana,رغوانا,5 pieces,piece,5,426,0,30,0,0,
+Tissues and kitchen rolls,Facial tissues,مناديل وجه,Naumaya,نعومايا,10 x 150,100 pieces,15,1564,0,4,0,1,
+Tissues and kitchen rolls,Kitchen rolls,لفائف مطبخ,Naumaya,نعومايا,6 rolls,piece,6,1329,0,4,0,0,
+Tissues and kitchen rolls,Toilet rolls,لفائف حمام,Naumaya,نعومايا,12 rolls,piece,12,1700,0,4,0,0,
+Tissues and kitchen rolls,Facial tissues,مناديل وجه,Tamra,تمرة,5 x 150,100 pieces,7.5,596,0,8,-1,0,
+Tissues and kitchen rolls,"Pocket tissues, soft",مناديل جيب ناعمة,Naumaya,نعومايا,10 packs,piece,10,542,0,18,1,0,
+Floor and surface cleaners,"Floor cleaner, oud",منظف أرضيات بالعود,Fawhana,فوحانا,3 L,L,3,1533,0,6,0,1,
+Floor and surface cleaners,All purpose spray,بخاخ متعدد الاستعمالات,Raghwana,رغوانا,750 ml,L,0.75,951,0,12,0,0,
+Floor and surface cleaners,Glass cleaner,منظف زجاج,Tamra,تمرة,750 ml,L,0.75,542,0,12,-1,0,
+Floor and surface cleaners,Bathroom cleaner,منظف حمامات,Raghwana,رغوانا,750 ml,L,0.75,1019,0,12,0,0,
+Fans and cooling,Table fan,مروحة طاولة,Nasmaya,نسمايا,40 cm,piece,1,6130,0,4,0,1,
+Fans and cooling,"Hand fan, rechargeable",مروحة يد قابلة للشحن,Nasmaya,نسمايا,1 piece,piece,1,2723,0,14,1,0,
+Fans and cooling,Cool box,صندوق تبريد,Nasmaya,نسمايا,24 L,piece,1,5108,0,3,0,0,
+Nappies and wipes,"Nappies, size 4",حفاضات مقاس ٤,Nunaya,نونايا,64 pieces,piece,64,3782,0,5,0,1,
+Nappies and wipes,"Nappies, size 5",حفاضات مقاس ٥,Nunaya,نونايا,56 pieces,piece,56,3782,0,5,0,0,
+Nappies and wipes,"Nappy pants, size 5",حفاضات سروال مقاس ٥,Nunaya,نونايا,50 pieces,piece,50,4097,0,5,1,0,
+Nappies and wipes,"Nappies, size 4",حفاضات مقاس ٤,Tamra,تمرة,60 pieces,piece,60,2681,0,5,-1,0,
+Nappies and wipes,Baby wipes,مناديل مبللة للأطفال,Nunaya,نونايا,3 x 72,100 pieces,2.16,1356,0,12,0,0,
+Shampoo and soap,"Shampoo, olive",شامبو بالزيتون,Reehanaya,ريحانايا,400 ml,100 ml,4,1069,0,18,0,1,
+Shampoo and soap,"Shower gel, oud",جل استحمام بالعود,Reehanaya,ريحانايا,500 ml,100 ml,5,978,0,18,1,0,
+Shampoo and soap,Hand soap,صابون سائل لليدين,Reehanaya,ريحانايا,500 ml,100 ml,5,691,0,18,0,0,
+Shampoo and soap,Bar soap,صابون,Tamra,تمرة,4 x 125 g,100 g,5,457,0,24,-1,0,
+Shampoo and soap,"Hair oil, black seed",زيت شعر بالحبة السوداء,Reehanaya,ريحانايا,200 ml,100 ml,2,1167,0,30,0,0,
+Toothpaste and brushes,"Toothpaste, mint",معجون أسنان بالنعناع,Dentoora,دنتورا,100 ml,100 ml,1,628,0,40,0,1,
+Toothpaste and brushes,"Toothpaste, miswak",معجون أسنان بالمسواك,Dentoora,دنتورا,120 g,100 g,1.2,725,0,40,0,0,
+Toothpaste and brushes,Toothpaste,معجون أسنان,Tamra,تمرة,100 ml,100 ml,1,363,0,40,-1,0,
+Toothpaste and brushes,"Toothbrushes, soft",فرش أسنان ناعمة,Dentoora,دنتورا,3 pieces,piece,3,943,0,40,1,0,
+School things,Exercise books,دفاتر مدرسية,Qalamna,قلمنا,5 pieces,piece,5,789,0,16,0,1,
+School things,Colouring pencils,أقلام تلوين,Qalamna,قلمنا,24 pieces,piece,24,1069,0,24,0,0,
+School things,Lunch box,علبة طعام,Qalamna,قلمنا,1 piece,piece,1,1574,0,10,1,0,
+School things,Water bottle,قارورة ماء,Qalamna,قلمنا,600 ml,piece,1,1735,0,14,1,0,
+School things,"Ball pens, blue",أقلام حبر جاف أزرق,Tamra,تمرة,10 pieces,piece,10,502,0,40,-1,0,
+Sun cream and repellent,Sun cream SPF 50,واقي شمس عامل حماية ٥٠,Zillaya,ظلايا,100 ml,100 ml,1,2836,0,30,0,1,
+Sun cream and repellent,"After sun gel, aloe",جل الصبار بعد الشمس,Zillaya,ظلايا,250 ml,100 ml,2.5,1889,0,24,1,0,
+Sun cream and repellent,Mosquito spray,بخاخ طارد البعوض,Zillaya,ظلايا,100 ml,100 ml,1,1419,0,30,0,0,

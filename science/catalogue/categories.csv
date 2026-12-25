@@ -1,0 +1,13 @@
+key,name_en,name_ar,fresh
+bread,Bread and bakery,الخبز والمخبوزات,1
+dairy,Dairy and eggs,الألبان والبيض,1
+meat,"Meat, poultry and fish",اللحوم والدواجن والأسماك,1
+produce,"Fruit, salad and ready to eat",الفواكه والسلطات والوجبات الجاهزة,1
+rice,"Rice, flour and pulses",الأرز والطحين والبقوليات,0
+oil,"Oil, ghee and sugar",الزيت والسمن والسكر,0
+cans,Cans and sauces,المعلبات والصلصات,0
+drinks,"Water, juice and soft drinks",المياه والعصائر والمشروبات الغازية,0
+tea,"Tea, coffee and karak",الشاي والقهوة والكرك,0
+sweets,"Dates, sweets and snacks",التمور والحلويات والمقرمشات,0
+home,Cleaning and home,التنظيف والمنزل,0
+family,"Baby, care and school",الأطفال والعناية والمدرسة,0

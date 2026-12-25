@@ -1,0 +1,8 @@
+# Only what the image needs: the code, the data of the science and the list of packages.
+*
+!science
+!thaman
+!pyproject.toml
+!uv.lock
+**/__pycache__
+science/data/local

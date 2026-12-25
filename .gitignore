@@ -1,0 +1,30 @@
+# Python
+/.venv/
+__pycache__/
+*.pyc
+
+# Tool caches
+/.hypothesis/
+/.mypy_cache/
+/.pytest_cache/
+/.ruff_cache/
+/.coverage
+/htmlcov/
+
+# The development database
+/.pgdata/
+
+# Secrets (the template stays in git)
+.env
+.env.*
+!.env.example
+
+# Editors / OS
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+# The two years of the other markets: too big, and made again in a minute
+/science/data/local/

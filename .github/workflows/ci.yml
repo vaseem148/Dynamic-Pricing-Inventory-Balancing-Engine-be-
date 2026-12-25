@@ -1,0 +1,131 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  OPENBLAS_NUM_THREADS: "1"
+  PYTHONUTF8: "1"
+
+jobs:
+  style:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: Format
+        shell: bash
+        run: |
+          uv run ruff format --check . | tee format.txt && exit 0
+          sed -n 's/^Would reformat: \(.*\)$/::error file=\1,title=Format::Run uv run ruff format/p' format.txt
+          exit 1
+      - name: Linter
+        run: uv run ruff check --output-format github .
+
+  types:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: Types
+        shell: bash
+        run: |
+          uv run mypy thaman science scripts tests | tee types.txt && exit 0
+          sed -nE 's/^([^:]+):([0-9]+): error: (.*)$/::error file=\1,line=\2,title=Types::\3/p' types.txt
+          exit 1
+
+  # The market, the learning and the decisions, held against the truth that only the market knows.
+  science:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: Tests of the science
+        run: uv run pytest tests/science --durations=10 --junitxml=report.xml
+      - name: What failed
+        if: failure()
+        run: python3 .github/what_failed.py report.xml
+
+  # Everything that a browser can ask for, on a real PostgreSQL. Every answer is held against the API document.
+  service:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      TEST_DATABASE_URL: postgresql://thaman:thaman@127.0.0.1:5432/thaman
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: thaman
+          POSTGRES_PASSWORD: thaman
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U thaman"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: Tests of the service
+        run: uv run pytest tests --ignore=tests/science --durations=10 --junitxml=report.xml
+      - name: What failed
+        if: failure()
+        run: python3 .github/what_failed.py report.xml
+
+  image:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/build-push-action@v7
+        with:
+          context: .
+          load: true
+          tags: thaman-api
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+      # As much memory as a free server has: it fills an empty database, lets a visitor in, and works out a night.
+      - name: The image works with 512 MB
+        shell: bash
+        run: |
+          docker network create thaman
+          docker run -d --name db --network thaman -e POSTGRES_USER=thaman -e POSTGRES_PASSWORD=thaman postgres:18
+          timeout 60 sh -c 'until docker exec db pg_isready -h 127.0.0.1 -U thaman; do sleep 1; done'
+          docker run -d --name api --network thaman -p 4020:4020 --memory 512m --memory-swap 512m \
+            -e DATABASE_URL=postgresql://thaman:thaman@db/thaman -e SECRET_KEY="$(openssl rand -hex 32)" \
+            -e WEB_ORIGINS=http://localhost:3020 -e PUBLIC_URL=http://localhost:4020 thaman-api
+          python3 scripts/smoke.py http://localhost:4020 || {
+            echo "::error title=The image::$(docker logs api 2>&1 | tail -n 15 | cut -c1-300 | sed 's/%/%25/g' | tr '\n' '~' | sed 's/~/%0A/g')"
+            exit 1
+          }
+          docker stats --no-stream api
+          docker image ls thaman-api
+      - name: What the server said
+        if: always()
+        run: docker logs api 2>&1 | tail -n 80
